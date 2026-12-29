@@ -1,0 +1,6 @@
+[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
+3
+true
+ | 6b025765f1e24e33a3c0cafc | 
+8
+Your Placed order is present in order history table

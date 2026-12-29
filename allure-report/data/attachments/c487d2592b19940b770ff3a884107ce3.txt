@@ -1,0 +1,6 @@
+10
+Worker: 7, Parallel: 3
+[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
+3
+true
+ | 6b025723f1e24e33a3c0ca4c | 

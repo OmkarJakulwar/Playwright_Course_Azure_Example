@@ -1,0 +1,5 @@
+Number of event cards: 0
+locator('[data-testid=\'event-card\']').filter({ hasText: 'Diwali Event 1795315464325' })
+Seats before booking: 50
+Booking reference: D-Y5FCZ4
+Seats after booking: 49

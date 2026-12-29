@@ -1,0 +1,2 @@
+Enter a valid email
+Password does not meet the requirements below

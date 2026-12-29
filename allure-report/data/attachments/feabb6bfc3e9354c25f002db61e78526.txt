@@ -1,0 +1,9 @@
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YWRmZjZiMGE5MGE0MTlhYTgyY2FlMTAiLCJ1c2VyRW1haWwiOiJvbWthcmpha3Vsd2FyOTVAZ21haWwuY29tIiwidXNlck1vYmlsZSI6ODMwODk2NDc0OCwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NTMxNTUzMywiZXhwIjoxODI2ODczMTMzfQ.lZZ0-AsZIT_92scNvpLjpwcJK9cwLBsw1huK2J_PSlE
+{
+  orders: [ '6b02574df1e24e33a3c0ca9f' ],
+  productOrderId: [ '6960eae1c941646b7a8b3ed3' ],
+  message: 'Order Placed Successfully'
+}
+Order Placed Successfully
+8
+Your Placed order is present in order history table
